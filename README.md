@@ -1,15 +1,5 @@
----
-title: eooce-docker-nodejs-warp-xray-tunnel
-emoji: 💻
-colorFrom: indigo
-colorTo: red
-sdk: docker
-pinned: false
-license: mit
----
 
-Check out the configuration reference at
-https://huggingface.co/docs/hub/spaces-config-reference
+
 
 ## hugggingfface部署指南
 
@@ -85,4 +75,3 @@ GPL）发布，并附加以下说明：
 如需获得商业授权，请联系原作者：[admin@eooce.com]
 
 版权所有 ©2025 `eooce`
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
